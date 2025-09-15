@@ -1,0 +1,47 @@
+.uk-logo span {
+    color: white;
+    font-size: 3rem;
+
+}
+.uk-navbar-nav a {
+    color: white !important;
+    transition: 0.3s;
+}
+.uk-navbar-nav a:hover {
+    color: #D7CCC8 !important;
+}
+
+.centered-slider {
+    max-width: 1200px;
+    margin: 40px auto;
+}
+.centered-slider .uk-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    margin: 0 15px;
+}
+.centered-slider .uk-card-media-top {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.centered-slider .uk-card-media-top img {
+    max-height: 400px;
+    width: auto;
+    object-fit: contain;
+}
+.centered-slider .uk-card-body {
+     text-align: center;
+     padding: 20px 10px;
+}
+        /* Видимые стрелки навигации */
+.slider-nav-visible .uk-slidenav {
+      opacity: 1 !important;
+      background: rgba(116, 72, 45, 0.7);
+      padding: 15px;
+      border-radius: 50%;
+      color: white;
+}

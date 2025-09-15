@@ -1,0 +1,98 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Maison du Chocolat</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/uikit@3.16.0/dist/css/uikit.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.16.0/dist/js/uikit.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.16.0/dist/js/uikit-icons.min.js"></script>
+    <link rel="stylesheet" href="{% static 'chocolate/style.css' %}">
+</head>
+<body>
+    <header class="uk-background-secondary uk-padding uk-margin uk-border-rounded" style="background-color: #74482D;">
+        <div class="uk-container">
+            <nav class="uk-navbar" uk-navbar>
+                <div class="uk-navbar-left">
+                    <a class="uk-navbar-item uk-logo" style="color: white;" href="#">
+                        <span class="uk-display-block">La Maison du</span>
+                        <span class="uk-display-block">Chocolat</span>
+                    </a>
+                </div>
+                <div class="uk-navbar-right">
+                    <ul class="uk-navbar-nav">
+                        <li><a href="#" class="uk-text-bold" style="color: white;">Каталог</a></li>
+                        <li><a href="#" class="uk-text-bold" style="color: white;">Отзывы</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="uk-container">
+        <!-- Центрированный слайдер -->
+        <div class="centered-slider uk-position-relative uk-visible-toggle slider-nav-visible" tabindex="-1" uk-slider>
+            <div class="uk-slider-container">
+                <ul class="uk-slider-items uk-grid uk-grid-medium">
+                    <!-- Слайд 1 -->
+                    <li>
+                        <div class="uk-card uk-card-default">
+                            <div class="uk-card-media-top">
+                                <img src="{% static 'images/image 2.png' %}" alt="Valrhona">
+                            </div>
+                            <div class="uk-card-body">
+                                <p class="uk-text-large">Valrhona</p>
+                            </div>
+                        </div>
+                    </li>
+                    <!-- Слайд 2 -->
+                    <li>
+                        <div class="uk-card uk-card-default">
+                            <div class="uk-card-media-top">
+                                <img src="{% static 'images/image 3.png' %}" alt="Peche Mignon">
+                            </div>
+                            <div class="uk-card-body">
+                                <p class="uk-text-large">Peche Mignon</p>
+                            </div>
+                        </div>
+                    </li>
+                    <!-- Слайд 3 -->
+                    <li>
+                        <div class="uk-card uk-card-default">
+                            <div class="uk-card-media-top">
+                                <img src="{% static 'images/image 4.png' %}" alt="Douceur">
+                            </div>
+                            <div class="uk-card-body">
+                                <p class="uk-text-large">Douceur</p>
+                            </div>
+                        </div>
+                    </li>
+                    <!-- Слайд 4 -->
+                    <li>
+                        <div class="uk-card uk-card-default">
+                            <div class="uk-card-media-top">
+                                <img src="{% static 'images/image 5.png' %}" alt="ChocoLuxe">
+                            </div>
+                            <div class="uk-card-body">
+                                <p class="uk-text-large">ChocoLuxe</p>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Стрелки навигации -->
+            <a class="uk-position-center-left uk-position-small" href="#" uk-slidenav-previous uk-slider-item="previous"></a>
+            <a class="uk-position-center-right uk-position-small" href="#" uk-slidenav-next uk-slider-item="next"></a>
+
+            <!-- Индикаторы слайдов -->
+            <ul class="uk-slider-nav uk-dotnav uk-flex-center uk-margin"></ul>
+        </div>
+    </div>
+
+    <div class="uk-container uk-margin">
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>
